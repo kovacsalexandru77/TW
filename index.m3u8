@@ -1,0 +1,191 @@
+#EXTM3U
+#EXTINF:-1,+AMC HU
+http://195.189.60.31:8003/play/a0cb/index.m3u8
+#EXTINF:-1,+AMC RO txt
+http://195.189.60.31:8003/play/a0em/index.m3u8
+#EXTINF:-1,+AXN Black RO
+http://195.189.60.31:8003/play/a0g9/index.m3u8
+#EXTINF:-1,+AXN Romania RO
+http://195.189.60.31:8003/play/a0ga/index.m3u8
+#EXTINF:-1,+AXN White RO
+http://195.189.60.31:8003/play/a0g8/index.m3u8
+#EXTINF:-1,+Animal Planet HU
+http://195.189.60.31:8003/play/a0gk/index.m3u8
+#EXTINF:-1,+Antena 1 RO
+http://195.189.60.31:8003/play/a0eq/index.m3u8
+#EXTINF:-1,+Antena 3 RO
+http://195.189.60.31:8003/play/a0eg/index.m3u8
+#EXTINF:-1,+Antena Stars RO
+http://195.189.60.31:8003/play/a0eu/index.m3u8
+#EXTINF:-1,+Auto Motor Sport HU ROtxt
+http://195.189.60.31:8003/play/a0ex/index.m3u8
+#EXTINF:-1,+BBC Earth HU EN ROtxt
+http://195.189.60.31:8003/play/a0en/index.m3u8
+#EXTINF:-1,+Bollywood TV RO txt
+http://195.189.60.31:8003/play/a0dp/index.m3u8
+#EXTINF:-1,+CBS Reality EN ROtxt 0b02
+http://195.189.60.31:8003/play/a0cf/index.m3u8
+#EXTINF:-1,+Cartoon Network HU
+http://195.189.60.31:8003/play/a0c8/index.m3u8
+#EXTINF:-1,+DIGI Sport 1 HD RO
+http://195.189.60.31:8003/play/a0ac/index.m3u8
+#EXTINF:-1,+DIGI Sport 2 HD RO HU
+http://195.189.60.31:8003/play/a0ad/index.m3u8
+#EXTINF:-1,+Dikh TV HU 0d97
+http://195.189.60.31:8003/play/a0gq/index.m3u8
+#EXTINF:-1,+Direct One HD HU
+http://195.189.60.31:8003/play/a0dk/index.m3u8
+#EXTINF:-1,+Direct One HU
+http://195.189.60.31:8003/play/a0dl/index.m3u8
+#EXTINF:-1,+Discovery HU
+http://195.189.60.31:8003/play/a0a4/index.m3u8
+#EXTINF:-1,+Disney RO
+http://195.189.60.31:8003/play/a0ck/index.m3u8
+#EXTINF:-1,+Duna HU
+http://195.189.60.31:8003/play/a0a0/index.m3u8
+#EXTINF:-1,+E! Entertainment EN HU ROtxt
+http://195.189.60.31:8003/play/a0ek/index.m3u8
+#EXTINF:-1,+Eurosport 2 HU 1180 1802
+http://195.189.60.31:8003/play/a09q/index.m3u8
+#EXTINF:-1,+Eurosport SD HU 1880 1802
+http://195.189.60.31:8003/play/a0gm/index.m3u8
+#EXTINF:-1,+Fashion TV
+http://195.189.60.31:8003/play/a09z/index.m3u8
+#EXTINF:-1,+Fashion TV EN 0d97
+http://195.189.60.31:8003/play/a0f9/index.m3u8
+#EXTINF:-1,+Film 4 HU
+http://195.189.60.31:8003/play/a0gu/index.m3u8
+#EXTINF:-1,+Film Cafe RO
+http://195.189.60.31:8003/play/a0ep/index.m3u8
+#EXTINF:-1,+Film Mania HU
+http://195.189.60.31:8003/play/a0et/index.m3u8
+#EXTINF:-1,+FilmBox Extra HD HU EN ROtxt
+http://195.189.60.31:8003/play/a0fe/index.m3u8
+#EXTINF:-1,+FilmBox Extra HU
+http://195.189.60.31:8003/play/a0gj/index.m3u8
+#EXTINF:-1,+Filmbox Premium HU
+http://195.189.60.31:8003/play/a0f6/index.m3u8
+#EXTINF:-1,+Focus Sat TV RO
+http://195.189.60.31:8003/play/a0dr/index.m3u8
+#EXTINF:-1,+Galaxy4 HU
+http://195.189.60.31:8003/play/a0gt/index.m3u8
+#EXTINF:-1,+HBO 2 HU 1880
+http://195.189.60.31:8003/play/a09u/index.m3u8
+#EXTINF:-1,+HBO HD HU
+http://195.189.60.31:8003/play/a0ei/index.m3u8
+#EXTINF:-1,+Happy Channel RO
+http://195.189.60.31:8003/play/a0es/index.m3u8
+#EXTINF:-1,+History HD HU EN ROtxt 0b02 0d97
+http://195.189.60.31:8003/play/a0ff/index.m3u8
+#EXTINF:-1,+ID Investigation Discovery HU
+http://195.189.60.31:8003/play/a09p/index.m3u8
+#EXTINF:-1,+Izaura TV HU
+http://195.189.60.31:8003/play/a0e0/index.m3u8
+#EXTINF:-1,+JimJam HU
+http://195.189.60.31:8003/play/a0hp/index.m3u8
+#EXTINF:-1,+JimJam RO
+http://195.189.60.31:8003/play/a0do/index.m3u8
+#EXTINF:-1,+M1 HU 1880
+http://195.189.60.31:8003/play/a09o/index.m3u8
+#EXTINF:-1,+M2/Petőfi TV HU 1880
+http://195.189.60.31:8003/play/a09x/index.m3u8
+#EXTINF:-1,+MATCH4 HU 1802 1880
+http://195.189.60.31:8003/play/a0gl/index.m3u8
+#EXTINF:-1,+Max4 HU 0d97
+http://195.189.60.31:8003/play/a0gi/index.m3u8
+#EXTINF:-1,+Metropola TV RO
+http://195.189.60.31:8003/play/a0gg/index.m3u8
+#EXTINF:-1,+Minimax RO 0b02
+http://195.189.60.31:8003/play/a0er/index.m3u8
+#EXTINF:-1,+Minimax hun 0d97
+http://195.189.60.31:8003/play/a0dq/index.m3u8
+#EXTINF:-1,+Minimax hun 1880
+http://195.189.60.31:8003/play/a09n/index.m3u8
+#EXTINF:-1,+Mozi+ HU 0d97
+http://195.189.60.31:8003/play/a0cg/index.m3u8
+#EXTINF:-1,+Muzsika TV HU
+http://195.189.60.31:8003/play/a0dw/index.m3u8
+#EXTINF:-1,+N24 RO
+http://195.189.60.31:8003/play/a0ej/index.m3u8
+#EXTINF:-1,+Nat Geo HD HU
+http://195.189.60.31:8003/play/a0gd/index.m3u8
+#EXTINF:-1,+Nat Geo HD RO
+http://195.189.60.31:8003/play/a0ge/index.m3u8
+#EXTINF:-1,+Nat Geo HU
+http://195.189.60.31:8003/play/a0ca/index.m3u8
+#EXTINF:-1,+Nat Geo Wild HD EN ROtxt 0b02
+http://195.189.60.31:8003/play/a0f0/index.m3u8
+#EXTINF:-1,+Nat Geo Wild HU 1880
+http://195.189.60.31:8003/play/a0gw/index.m3u8
+#EXTINF:-1,+Nat Geo Wild RO txt eng 0b02
+http://195.189.60.31:8003/play/a0dn/index.m3u8
+#EXTINF:-1,+NickMusic EN
+http://195.189.60.31:8003/play/a0dx/index.m3u8
+#EXTINF:-1,+PRO TV HD RO 1880 0d97
+http://195.189.60.31:8003/play/a0ae/index.m3u8
+#EXTINF:-1,+RTL GOLD HU
+http://195.189.60.31:8003/play/a0dy/index.m3u8
+#EXTINF:-1,+RTL HAROM HU
+http://195.189.60.31:8003/play/a0du/index.m3u8
+#EXTINF:-1,+RTL HD HU 0b02
+http://195.189.60.31:8003/play/a0f3/index.m3u8
+#EXTINF:-1,+RTL HU
+http://195.189.60.31:8003/play/a0gp/index.m3u8
+#EXTINF:-1,+RTL KETTO HU
+http://195.189.60.31:8003/play/a0dz/index.m3u8
+#EXTINF:-1,+SPORT 2 HU1880
+http://195.189.60.31:8003/play/a09t/index.m3u8
+#EXTINF:-1,+Sorozat+ HU
+http://195.189.60.31:8003/play/a0dv/index.m3u8
+#EXTINF:-1,+Spektrum Home HU 1880
+http://195.189.60.31:8003/play/a09y/index.m3u8
+#EXTINF:-1,+Sport 1 HD hun 0d97 1880
+http://195.189.60.31:8003/play/a0f2/index.m3u8
+#EXTINF:-1,+Sport Extra RO
+http://195.189.60.31:8003/play/a0ey/index.m3u8
+#EXTINF:-1,+TV2 Comedy HU
+http://195.189.60.31:8003/play/a0cm/index.m3u8
+#EXTINF:-1,+TV2 HD
+http://195.189.60.31:8003/play/a0fa/index.m3u8
+#EXTINF:-1,+TV2 HD HU
+http://195.189.60.31:8003/play/a0a9/index.m3u8
+#EXTINF:-1,+TV2 HU
+http://195.189.60.31:8003/play/a0go/index.m3u8
+#EXTINF:-1,+TV2 Kids HU
+http://195.189.60.31:8003/play/a0cu/index.m3u8
+#EXTINF:-1,+TV2 Sef HU
+http://195.189.60.31:8003/play/a0c9/index.m3u8
+#EXTINF:-1,+TV4 HU
+http://195.189.60.31:8003/play/a0ci/index.m3u8
+#EXTINF:-1,+TVR 1 RO
+http://195.189.60.31:8003/play/a0eh/index.m3u8
+#EXTINF:-1,+TVR 3 RO
+http://195.189.60.31:8003/play/a0ev/index.m3u8
+#EXTINF:-1,+VIASAT 3 HU 0d97
+http://195.189.60.31:8003/play/a0gb/index.m3u8
+#EXTINF:-1,+VIASAT 6 HU 0d97
+http://195.189.60.31:8003/play/a0gc/index.m3u8
+#EXTINF:-1,+Viasat Explore HD HU
+http://195.189.60.31:8003/play/a0hr/index.m3u8
+#EXTINF:-1,+Viasat Explore HD RO
+http://195.189.60.31:8003/play/a0ce/index.m3u8
+#EXTINF:-1,+Viasat History HU
+http://195.189.60.31:8003/play/a0ht/index.m3u8
+#EXTINF:-1,+Viasat History RO
+http://195.189.60.31:8003/play/a0cc/index.m3u8
+#EXTINF:-1,+Viasat Nature HU EN ROtxt
+http://195.189.60.31:8003/play/a0gs/index.m3u8
+#EXTINF:-1,+Zenebutik HU 0d97 0b02
+http://195.189.60.31:8003/play/a0cn/index.m3u8
+#EXTINF:-1,+Zu TV RO
+http://195.189.60.31:8003/play/a0el/index.m3u8
+#EXTINF:-1,+m2 HD HU 0d97
+http://195.189.60.31:8003/play/a0f1/index.m3u8
+#EXTINF:-1,+m5 HD HU
+http://195.189.60.31:8003/play/a0fd/index.m3u8
+#EXTINF:-1,+m5 HU
+http://195.189.60.31:8003/play/a0cl/index.m3u8
+#EXTINF:-1,Favorit TV RO
+http://195.189.60.31:8003/play/a0ew/index.m3u8
+#EXTINF:-1,Stingray CMUSIC
+http://195.189.60.31:8003/play/a0ch/index.m3u8
